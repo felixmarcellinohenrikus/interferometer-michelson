@@ -153,7 +153,7 @@ with col1:
     """)
     st.latex(r"n_{sampel} = n_{aquades} + \frac{\Delta m \cdot \lambda}{2 \cdot t}")
     st.write("Dimana:")
-    st.write("- $n_{aquades} \approx 1.333$ (Indeks bias aquades)")
+    st.write("- n_aquades ≈ 1.333 (Indeks bias aquades)")
     st.write("- $\Delta m$ = Jumlah pergeseran frinji")
     st.write("- $\lambda$ = Panjang gelombang cahaya")
     st.write("- $t$ = Tebal sel sampel")
